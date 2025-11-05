@@ -1,0 +1,59 @@
+body{
+    background-color: #09A7A1;
+}
+h1{
+    text-align: center;
+    color: #09A7A1;
+    font-size: 50px;
+    background-color: aliceblue;
+}
+.pen{
+    display: inline-block;
+    border: 2px solid aliceblue;
+    width: 100px;
+    height: 50px;
+    padding-left: 60px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+#art{
+    display: table;
+    background-color: #AEEEEE;
+    border: 2px solid aliceblue;
+    border-radius: 4px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.row{
+    display: table-row;
+}
+.pix{
+    display: table-cell;
+    border: 2px solid aliceblue;
+    width: 70px;
+    height: 70px;
+}
+#pen1{
+    background-color: #AEEEEE;
+}
+#pen2{
+    background-color:black ;
+}
+#pen3{
+    background-color:orange ;
+}
+#pen4{
+    background-color:darkgreen ;
+}
+#pen5{
+    background-color:deeppink
+}
+#pen6{
+    background-color:greenyellow;
+}
+#pen7{
+    background-color:darkmagenta ;
+}
+#pen8{
+    background-color:navy ;
+}
